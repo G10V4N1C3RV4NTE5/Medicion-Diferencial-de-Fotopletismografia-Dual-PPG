@@ -64,6 +64,18 @@ Referencia: esfigmomanómetro digital en el brazo izquierdo.
 - Regresión grupal (M = 18): SBP R² = 0.21–0.26 (RMSE ≈ 7.6–7.8 mmHg); DBP R² ≤ 0.01.
 - Ajustes individuales (M = 3): reportados de forma descriptiva (1 grado de libertad).
 
+## Adaptador anatómico impreso en 3D (sensor de oreja)
+
+Para fijar el MAX30102 proximal en el lóbulo de la oreja derecha se diseñó e imprimió en 3D un adaptador anatómico. La pieza sigue el contorno del pabellón auricular y aloja el módulo en la zona del lóbulo, lo que mantiene el sensor en una posición repetible entre voluntarios. Cuenta con ojales en la parte posterior para su sujeción.
+
+- **Dimensiones:** 50 × 65.5 × 11 mm
+- **Archivo de impresión:** (adaptador_anatomico.stl)
+- **Diseño / impresión:** tinkercad · PLA
+- **Sujeción:** sujeción anatómica tipo pendiente
+
+[Adaptador anatómico con el MAX30102 colocado en la oreja](Adaptador_Oreja.png)
+
+
 ## Alcances y trabajo futuro
 
 Estudio exploratorio (N = 6, 3 lecturas de referencia por sujeto). Como mejoras: ampliar la muestra, registrar más lecturas de PA por etapa, analizar la Etapa 3 durante el
