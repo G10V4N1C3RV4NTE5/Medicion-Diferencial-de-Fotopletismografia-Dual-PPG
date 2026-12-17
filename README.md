@@ -75,7 +75,3 @@ Para fijar el MAX30102 proximal en el lóbulo de la oreja derecha se diseñó e 
 
 [Adaptador anatómico con el MAX30102 colocado en la oreja](Adaptador_Oreja.png)
 
-
-## Alcances y trabajo futuro
-
-Estudio exploratorio (N = 6, 3 lecturas de referencia por sujeto). Como mejoras: ampliar la muestra, registrar más lecturas de PA por etapa, analizar la Etapa 3 durante el
